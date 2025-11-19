@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+</head>
+<body>
+    <!-- 
+    Design responsivo: trata-se da adaptação de layout para dispositivos e tamanhos de tela diferentes 
+    asd
+    
+    Breakpoints: momentos de quebra para que o layout se encaixe na tela
+
+    ====================================================================================================
+
+    Sequencia: 
+        • layout fluido
+        • midia fluida
+        • media queries
+
+        Questões importantes: "Mobile first" ou "Web first"
+
+            1. conversão matematica de um layout de dimensoes:
+                contexto geral: 1150px
+                header/footer: 1150px
+                nav: 300px
+                main: 600px
+                aside: 250px
+
+                        header/footer:
+                100%
+
+                        nav:
+                1150 -- 100
+                300 -- x
+                1150x = 30000
+                x = 30000/1150
+                x = 26,08695652173913
+
+                        main:
+                1150 -- 100
+                600 -- x
+                1150x = 60000
+                x = 60000/1150
+                x = 52,17391304347826
+
+                        aside:
+                1150 -- 100
+                250 -- x
+                1150x = 25000
+                x = 25000/1150
+                x = 21,73913043478261
+
+            --------------------------------------------------------------------------------------------
+
+            2. Tipografia responsiva:
+                em: tamanho da fonte do elemento pai.
+                    • Precisa-se saber o tamanho do elemento a ser mudado
+
+                rem: tamanho do elemento raiz
+                    • usar tamanho padrão (16px) como base
+                    EX: font size equivalente a 32px = 2rem
+
+                (O ideal seria o body com font-size em % e resto em rem)
+    -->
+</body>
+</html>
